@@ -7,12 +7,19 @@ There are some limitations with this mod currently, please read the module descr
 The attachment for the Spectrum Device **doesn't matter**, the frequency range displayed on the Spectrum Device will remain the same as defined in the Device Settings module.
 
 **Device Settings** – This first module is used to configure what is displayed on the Spectrum Device. This module is **required**, but it can be left on its default settings with no problem, so long as you take note of the minimum and maximum device frequency.
+
 **Minimum Device Frequency** – Sets the minimum frequency on the Spectrum Device.
+
 **Maximum Device Frequency** – Sets the maximum frequency on the Spectrum Device.
+
 **Minimum Signal Strength** – Sets the minimum signal strength on the Spectrum Device.
+
 **Maximum Signal Strength** – Sets the maximum signal strength on the Spectrum Device.
+
 **Minimum Selection Range** – Sets the minimum selection range on the Spectrum Device.
+
 **Maximum Selection Range** – Sets the maximum selection Range on the Spectrum Device.
+
 
 ![](https://i.imgur.com/heq5Jf7.png)
 

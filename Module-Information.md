@@ -14,9 +14,9 @@ The attachment for the Spectrum Device **doesn't matter**, the frequency range d
 **Minimum Selection Range** – Sets the minimum selection range on the Spectrum Device.
 **Maximum Selection Range** – Sets the maximum selection Range on the Spectrum Device.
 
-[img]https://i.imgur.com/heq5Jf7.png[/img]
+![](https://i.imgur.com/heq5Jf7.png)
 
-[img]https://i.imgur.com/1KDjauE.png[/img]
+![](https://i.imgur.com/1KDjauE.png)
 
 **Signal Receiver** – This module will determine how the receiver for signals is determined.
 **Receiving Method** – The methods available for receiving signals, there are two options:
@@ -27,7 +27,7 @@ The attachment for the Spectrum Device **doesn't matter**, the frequency range d
 
 Please note: These methods should not be used simultaneously in the same mission.
 
-[img]https://i.imgur.com/KwobyrY.png[/img]
+![](https://i.imgur.com/KwobyrY.png)
 
 **Signal Source** – This module sets which object(s) can be the source of a signal, and various configurations for that signal. This module can be activated by trigger.
 **Signal Name** – A custom name to identify the signal. Can be used by Disable Signal module.
@@ -43,13 +43,13 @@ Please note: These methods should not be used simultaneously in the same mission
 Please note: When using multiple signal receivers in editor testing/singleplayer the last receiver will act as the true receiver that controls the signal strength, and the signals will be displayed globally.
 i.e, if a signal has yourself and another unit as the receiver listed in that order, the signal won't change when you approach it, and if another signal only has another unit as the receiver, then you will see it on your device if that unit is within range.
 
-[img]https://i.imgur.com/0jrCpSN.png[/img]
+![](https://i.imgur.com/0jrCpSN.png)
 
 **Disable Signal** – Permanently disable a signal when activated. Can be activated by trigger.
 **Signal Name** – The custom name of the signal to disable. Must be a name already defined in a Signal Source module.
 **Signal Timeout** – How long after the module is activated will the signal be disabled.
 
-[img]https://i.imgur.com/iwZHIgg.png[/img]
+![](https://i.imgur.com/iwZHIgg.png)
 
 **How is Signal Strength determined?**
 The strength of a signal is based on the following:
